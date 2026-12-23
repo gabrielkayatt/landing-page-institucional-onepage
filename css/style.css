@@ -1,0 +1,457 @@
+/* Resetando todas as tags */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Formatando as fonts do site */
+body{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #333;
+    line-height: 25px;
+}
+.titulo{
+    font-family: Lobster, cursive;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+/* Formatando o menu principal */
+header{
+    width: 100%;
+    height: 40px;
+    background-color: #333;
+    padding: 5px;
+    line-height: 40px;
+    position: fixed;
+    z-index: 1000;
+}
+header nav{
+    float: left;
+}
+header nav .logo{
+    top: 10px;
+    left: 20px;
+    position: absolute;
+}
+header nav ul{
+    list-style: none;
+    left: 100px;
+    position: absolute;
+}
+header nav ul li{
+    display: inline-block;
+    width: 80px;
+    height: 30px;
+    text-align: center;
+}
+header nav ul li a:link,
+header nav ul li a:visited{
+    width: 80px;
+    height: 30px;
+    display: block;
+    text-decoration: none;
+    color: #DDD;
+}
+
+header nav ul li a:hover,
+header nav ul li a:active{
+    color: #FFF;
+}
+
+/* Formatando as redes sociais */
+.redes{
+    width: 50px;
+    height: 240px;
+    position: fixed;
+    top: 40%;
+    z-index: 900;
+    left: 10px;
+}
+.rede{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    transition: 0.5s ease;
+}
+.rede .icone{
+    padding: 10px;
+}
+.rede#facebook{
+    background-color: #2372A3;
+}
+.rede#x{
+    background-color: #0084B4;
+}
+.rede#youtube{
+    background-color: #B00;
+}
+.rede#instagram{
+    background-color: #F90;
+}
+.rede:hover{
+    cursor: pointer;
+    transform: translateX(-10px);
+    box-shadow: 5px 5px 5px 0 rgba(50, 50, 50, 0.6);
+}
+
+/* Formatando o banner */
+.banner{
+    position: relative;
+    top: 50px;
+}
+.banner img{
+    max-width: 100%;
+}
+.banner .titulo-banner{
+    font-size: 40px;
+    position: absolute;
+    top: 300px;
+    right: 50px;
+    color: #FFF;
+    text-shadow: 2px 2px 2px #333;
+    text-transform: uppercase;
+}
+.banner .slogan-banner{
+    font-size: 20px;
+    position: absolute;
+    top: 350px;
+    right: 50px;
+    color: #FFF;
+    text-shadow: 2px 2px 2px #333;
+}
+.banner .btn-banner{
+    position: absolute;
+    top: 400px;
+    right: 50px;
+    background-color: #1E90FF;
+    border-radius: 8px;
+    box-shadow: 2px 2px 2px #333;
+    transition: 0.5s ease;
+}
+.banner .btn-banner:hover{
+    background-color: #387BB9;
+}
+.banner .btn-banner a:link,
+.banner .btn-banner a:visited{
+    font-size: 20px;
+    color: #000;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+    transition: 0.5s ease;
+}
+.banner .btn-banner a:hover,
+.banner .btn-banner a:active{
+    color: #FFF;
+}
+
+/* Formatando o conteúdo do site */
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.row{
+    max-width: 100%;
+    text-align: center;
+}
+
+/* Formatando os serviços */
+.servico{
+    width: 31%;
+    margin: 0 1%;
+    float: left;
+}
+.servico .img-servico{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 1px solid #58B2F3;
+    box-shadow: 0 0 60px #AAA;
+}
+.servico .titulo-servico{
+    font-size: 30px;
+    line-height: 40px;
+}
+.servico .texto-servico{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.servico .btn-servico{
+    background-color: #777;
+    border-radius: 8px;
+    color: #FFF;
+    text-decoration: none;
+    padding: 10px;
+    transition: 0.5s ease;
+}
+.servico .btn-servico:hover{
+    background-color: #333;
+}
+
+.limpa{
+    clear: both;
+    float: none;
+}
+
+/* Formatando o portfólio */
+.portfolio,
+.img-portfolio{
+    width: 50%;
+}
+.img-portfolio img{
+    max-width: 100%;
+}
+.portfolio h2{
+    font-size: 40px;
+    line-height: 50px;
+}
+.portfolio h2 span{
+    color: #AAA;
+}
+.portfolio p{
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.portfolio .btn-portfolio{
+    background-color: #FFF;
+    border: 1px solid #6BA0F1;
+    border-radius: 8px;
+    padding: 20px;
+    color: #6BA0F1;
+    text-decoration: none;
+    transition: 0.5s ease;
+}
+.portfolio .btn-portfolio:hover{
+    background-color: #6BA0F1;
+    color: #FFF;
+}
+.esquerda{
+    float: left;
+}
+.direita{
+    float: right;
+}
+
+/* Formatando o formulário */
+form{
+    width: 100%;
+}
+form input[type=text],
+form input[type=email],
+form textarea{
+    width: 95%;
+    padding: 10px;
+    margin: 5px 0;
+    display: block;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+}
+
+form textarea{
+    resize: none;
+}
+
+form input[type=submit]{
+    background-color: #6BA0F1;
+    color: #FFF;
+    padding: 20px 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: 0.5s ease;
+}
+
+form input[type=submit]:hover{
+    background-color: #4682B4;
+}
+
+
+/* Formatando o rodapé */
+footer{
+    background-color: #333;
+    color: #FFF;
+    padding: 20px 0;
+}
+
+.whats{
+    width: 30px;
+    height: 30px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    transition: 0.5s ease;
+    border-radius: 50%;
+}
+.whats:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 2px 4px rgba(50, 50, 50, 0.6);
+}
+.contato{
+    width: 31%;
+    margin: 0 1%;
+    float: left;
+    text-align: left;
+}
+.contato h5{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.contato .titulo-rodape{
+    font-size: 20px;
+    font-weight: bold;
+}
+.contato ul{
+    margin-left: 30px;
+}
+.contato a:link,
+.contato a:visited{
+    color: #6BA0F1;
+    text-decoration: none;
+}
+.contato a:hover,
+.contato a:active{
+    text-decoration: underline;
+}
+.assinatura{
+    text-align: center;
+}
+.assinatura .barra-assinatura{
+    margin: 30px 0;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+
+/* Parte responsiva do site */
+@media only screen and (max-width: 1200px){
+    .banner .titulo-banner{
+        font-size: 30px;
+        position: absolute;
+        top: 200px;
+        right: 50px;
+    }
+    .banner .slogan-banner{
+        font-size: 15px;
+        position: absolute;
+        top: 250px;
+        right: 50px;
+    }
+    .banner .btn-banner{
+        position: absolute;
+        top: 300px;
+        right: 50px;
+    }
+}
+
+
+@media only screen and (max-width: 930px){
+    .banner .titulo-banner{
+        font-size: 20px;
+        position: absolute;
+        top: 100px;
+        right: 50px;
+    }
+    .banner .slogan-banner{
+        font-size: 13px;
+        position: absolute;
+        top: 150px;
+        right: 50px;
+    }
+    .banner .btn-banner{
+        position: absolute;
+        top: 200px;
+        right: 50px;
+    }
+    .banner .btn-banner a:link,
+    .banner .btn-banner a:visited{
+        padding: 15px;
+    }
+    .servico .titulo-servico{
+        font-size: 25px;
+    }
+    .servico .texto-servico{
+        font-size: 14px;
+    }
+    .portfolio h2{
+        font-size: 30px;
+    }
+    .portfolio p{
+        font-size: 14px;
+    }
+    .portfolio .btn-portfolio{
+        padding: 15px;
+    }
+}
+
+
+@media only screen and (max-width: 650px){
+    .banner .titulo-banner{
+        font-size: 18px;
+        position: absolute;
+        top: 40px;
+        right: 10px;
+    }
+    .banner .slogan-banner{
+        font-size: 13px;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+    }
+    .banner .btn-banner{
+        position: absolute;
+        top: 100px;
+        right: 10px;
+    }
+    .servico{
+        width: 100%;
+        clear: both;
+        margin-bottom: 80px;
+    }
+    .servico .titulo-servico{
+        font-size: 23px;
+    }
+    .portfolio{
+        width: 100%;
+    }
+    .direita,
+    .esquerda{
+        clear: both;
+    }
+    .img-portfolio{
+        width: 95%;
+    }
+    .portfolio h2{
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .contato{
+        width: 100%;
+        clear: both;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    .contato ul{
+        list-style: none;
+        margin-left: 0;
+    }
+    .redes{
+        width: 40px;
+        height: 200px;
+    }
+    .rede{
+        width: 40px;
+        height: 40px;
+    }
+    .rede .icone{
+        width: 25px;
+        padding: 8px;
+    }
+}
